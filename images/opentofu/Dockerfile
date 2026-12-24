@@ -2,7 +2,7 @@
 # ABOUTME: Sandbox base for Zenfra workers; the sandbox supplies user, workdir, HOME and the command
 
 # The apk stage is named "base" so a scheduled rebuild can re-run it with --no-cache-filter=base.
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS base
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS base
 
 ARG VERSION=dev
 ARG COMMIT=unknown
